@@ -1,4 +1,4 @@
-# is-trimmable
+# assembly <assembly> is-trimmable
 
 An assembly can declare itself as _trimmable_ by adding a 
 `[assembly: AssemblyMetadata ("Trimmable", "true")]` assembly-level
@@ -15,12 +15,12 @@ version.
 ## USAGE:
 
 ```bash
-cilout.dll is-trimmable [assembly] [OPTIONS]
+cilout assembly <assembly> is-trimmable [OPTIONS]
 ```
 
 ## ARGUMENTS:
 
-* `<assembly>`    Assembly to verify for presence of `[assembly: AssemblyMetadata ("Trimmable", "true")]`
+* `<assembly>`    Assembly to analyze
 
 ## OPTIONS:
 
@@ -40,7 +40,7 @@ cilout.dll is-trimmable [assembly] [OPTIONS]
 ## EXAMPLES:
 
 ```bash
-$ cilout is-trimmable bin/Debug/net6.0/cilout.dll
+$ cilout assembly bin/Debug/net6.0/cilout.dll is-trimmable
 
 Assembly `bin/Debug/net6.0/cilout.dll` is not trimmable.
 ```

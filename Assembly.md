@@ -1,0 +1,22 @@
+# assembly
+
+The `assembly` is not a complete command byt itself but a branch that
+groups all commands related to querying assemblies.
+
+## USAGE:
+
+```bash
+cilout assembly <assembly> [OPTIONS] <COMMAND>
+```
+
+## ARGUMENTS:
+
+* `<assembly>`    Assembly to analyze
+
+## OPTIONS:
+
+* `-h, --help`    Prints help information
+
+## COMMANDS:
+
+* `is-trimmable`    Check for the presence of [assembly: AssemblyMetadata ("Trimmable", "true")] inside the specified assembly
