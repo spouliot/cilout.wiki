@@ -51,3 +51,10 @@ CLI Configuration
             ├── Assembly assembly position 0 System.String
             └── Quiet --quiet | -q System.Boolean
 ```
+
+## Environment Variables
+
+### `V`
+
+You can set `V` to get extra verbosity when exicuting `cilout`. For 
+example this will print out exceptions on the console.
