@@ -20,3 +20,6 @@ cilout assembly <assembly> [OPTIONS] <COMMAND>
 ## COMMANDS:
 
 * `is-trimmable`    Check for the presence of [assembly: AssemblyMetadata ("Trimmable", "true")] inside the specified assembly
+* `has-entrypoint`  Check if the specified assembly has an entry point (e.g. `Main`) defined.
+* `references`      Show the metadata references, as a tree, inside the specified assembly
+* `definitions`     Show the metadata definitions, as a tree, inside the specified assembly

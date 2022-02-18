@@ -24,3 +24,4 @@ cilout appbundle <appbundle> [OPTIONS] <COMMAND>
 ## COMMANDS:
 
 * `is-trimmable`   Check for the presence of `[assembly: AssemblyMetadata ("Trimmable", "true")]` inside any assemblies of the appbundle
+* `has-entrypoint` Check if the specified application bundle has an assembly with an entry point (e.g. `Main`) defined
